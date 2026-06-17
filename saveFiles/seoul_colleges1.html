@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_c990697310ced697b552d4963da10ffe {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_c990697310ced697b552d4963da10ffe" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_c990697310ced697b552d4963da10ffe = L.map(
+                "map_c990697310ced697b552d4963da10ffe",
+                {
+                    center: [37.55, 126.98],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_12bd5d4f98eec0721e4b09d346e825ff = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_12bd5d4f98eec0721e4b09d346e825ff.addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+            tile_layer_12bd5d4f98eec0721e4b09d346e825ff.addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+            var marker_564be27b98809488e57ef5c74a888e1a = L.marker(
+                [37.592573, 127.046737],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_421408d0d1afb29aa5caf99d467bec61 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bb3bb0193576135894f53dfff2c173b7 = $(`<div id="html_bb3bb0193576135894f53dfff2c173b7" style="width: 100.0%; height: 100.0%;">KAIST 서울캠퍼스 </div>`)[0];
+                popup_421408d0d1afb29aa5caf99d467bec61.setContent(html_bb3bb0193576135894f53dfff2c173b7);
+            
+        
+
+        marker_564be27b98809488e57ef5c74a888e1a.bindPopup(popup_421408d0d1afb29aa5caf99d467bec61)
+        ;
+
+        
+    
+    
+            var marker_74b4d9790f28e9ffcb232f3fe340bfa0 = L.marker(
+                [37.5483449, 126.8547974],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_6bbf496eb70e9469b1955f3a8226e71d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c6ce85f57cbd0b9cc8e72b2b75d1e662 = $(`<div id="html_c6ce85f57cbd0b9cc8e72b2b75d1e662" style="width: 100.0%; height: 100.0%;">KC대학교</div>`)[0];
+                popup_6bbf496eb70e9469b1955f3a8226e71d.setContent(html_c6ce85f57cbd0b9cc8e72b2b75d1e662);
+            
+        
+
+        marker_74b4d9790f28e9ffcb232f3fe340bfa0.bindPopup(popup_6bbf496eb70e9469b1955f3a8226e71d)
+        ;
+
+        
+    
+    
+            var marker_4a001a5187477f3aba42e67741922339 = L.marker(
+                [37.5859218, 127.0043275],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_795e10669d760edf88e0b84fa8b63ccc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fc71019df272045d0ed2f57538c20802 = $(`<div id="html_fc71019df272045d0ed2f57538c20802" style="width: 100.0%; height: 100.0%;">가톨릭대학교(성신교정)</div>`)[0];
+                popup_795e10669d760edf88e0b84fa8b63ccc.setContent(html_fc71019df272045d0ed2f57538c20802);
+            
+        
+
+        marker_4a001a5187477f3aba42e67741922339.bindPopup(popup_795e10669d760edf88e0b84fa8b63ccc)
+        ;
+
+        
+    
+    
+            var marker_a39777c314f910883e769beeaba1fa69 = L.marker(
+                [37.4996227, 127.0060653],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_eb7e99d1a65c6a1a925e4e458c376903 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_50bcc81bf8bad7df0e14b2e429895ca9 = $(`<div id="html_50bcc81bf8bad7df0e14b2e429895ca9" style="width: 100.0%; height: 100.0%;">가톨릭대학교(성의교정)</div>`)[0];
+                popup_eb7e99d1a65c6a1a925e4e458c376903.setContent(html_50bcc81bf8bad7df0e14b2e429895ca9);
+            
+        
+
+        marker_a39777c314f910883e769beeaba1fa69.bindPopup(popup_eb7e99d1a65c6a1a925e4e458c376903)
+        ;
+
+        
+    
+    
+            var marker_3f20416462cfccf25a3aa253f16a3824 = L.marker(
+                [37.5676455, 126.96161],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_cec68f0353fe52b5a728182dd1574d1b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1e372355161f77ea6b22552769fb88d5 = $(`<div id="html_1e372355161f77ea6b22552769fb88d5" style="width: 100.0%; height: 100.0%;">감리교신학대학교</div>`)[0];
+                popup_cec68f0353fe52b5a728182dd1574d1b.setContent(html_1e372355161f77ea6b22552769fb88d5);
+            
+        
+
+        marker_3f20416462cfccf25a3aa253f16a3824.bindPopup(popup_cec68f0353fe52b5a728182dd1574d1b)
+        ;
+
+        
+    
+    
+            var marker_cd8d441984519dfede0183abfefc4c73 = L.marker(
+                [37.5407625, 127.0793428],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_c31d8cecdbe10a2c512a7db97270a581 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e06077e8f60a98a71ae046eeadd9e6af = $(`<div id="html_e06077e8f60a98a71ae046eeadd9e6af" style="width: 100.0%; height: 100.0%;">건국대학교</div>`)[0];
+                popup_c31d8cecdbe10a2c512a7db97270a581.setContent(html_e06077e8f60a98a71ae046eeadd9e6af);
+            
+        
+
+        marker_cd8d441984519dfede0183abfefc4c73.bindPopup(popup_c31d8cecdbe10a2c512a7db97270a581)
+        ;
+
+        
+    
+    
+            var marker_0176f6dea38c2a2c510341960356ac41 = L.marker(
+                [37.30048499999999, 127.035833],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_463c298f591df6f8191ea109adceced1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2c1b9296d7ad14d3a327089fe02c51fb = $(`<div id="html_2c1b9296d7ad14d3a327089fe02c51fb" style="width: 100.0%; height: 100.0%;">경기대학교 서울캠퍼스 </div>`)[0];
+                popup_463c298f591df6f8191ea109adceced1.setContent(html_2c1b9296d7ad14d3a327089fe02c51fb);
+            
+        
+
+        marker_0176f6dea38c2a2c510341960356ac41.bindPopup(popup_463c298f591df6f8191ea109adceced1)
+        ;
+
+        
+    
+    
+            var marker_cbc5a8b6f1e4162a6d4f41c5e272afef = L.marker(
+                [37.5961951, 127.052544],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_3b4ff335edc338cc3bd4c8bcba090c8d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_beceee60f78a617d88ea7880c64868de = $(`<div id="html_beceee60f78a617d88ea7880c64868de" style="width: 100.0%; height: 100.0%;">경희대학교 서울캠퍼스 </div>`)[0];
+                popup_3b4ff335edc338cc3bd4c8bcba090c8d.setContent(html_beceee60f78a617d88ea7880c64868de);
+            
+        
+
+        marker_cbc5a8b6f1e4162a6d4f41c5e272afef.bindPopup(popup_3b4ff335edc338cc3bd4c8bcba090c8d)
+        ;
+
+        
+    
+    
+            var marker_9c4ae681f76a196039778eddd5c9ac45 = L.marker(
+                [33.8477818, -117.9777482],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_b988c5dfa0fb666735c6a43fe1350868 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b638880270372064493fd207fb0801be = $(`<div id="html_b638880270372064493fd207fb0801be" style="width: 100.0%; height: 100.0%;">고려대학교</div>`)[0];
+                popup_b988c5dfa0fb666735c6a43fe1350868.setContent(html_b638880270372064493fd207fb0801be);
+            
+        
+
+        marker_9c4ae681f76a196039778eddd5c9ac45.bindPopup(popup_b988c5dfa0fb666735c6a43fe1350868)
+        ;
+
+        
+    
+    
+            var marker_46dd2c8c5ec9df46025b6d77c46e47c3 = L.marker(
+                [37.6194965, 127.0596958],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_7ccf4ef0ba99bb9c15ee7591e7680b0f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c60a02a0510aba1dc1b1177f2154eba4 = $(`<div id="html_c60a02a0510aba1dc1b1177f2154eba4" style="width: 100.0%; height: 100.0%;">광운대학교</div>`)[0];
+                popup_7ccf4ef0ba99bb9c15ee7591e7680b0f.setContent(html_c60a02a0510aba1dc1b1177f2154eba4);
+            
+        
+
+        marker_46dd2c8c5ec9df46025b6d77c46e47c3.bindPopup(popup_7ccf4ef0ba99bb9c15ee7591e7680b0f)
+        ;
+
+        
+    
+    
+            var marker_7397ce9937e918117e3c46daf87a3929 = L.marker(
+                [37.6096409, 126.997697],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_5d952fe9461797781f23e6fb730084af = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f1bd4164911d52e44c4cfc6a9e3c9829 = $(`<div id="html_f1bd4164911d52e44c4cfc6a9e3c9829" style="width: 100.0%; height: 100.0%;">국민대학교</div>`)[0];
+                popup_5d952fe9461797781f23e6fb730084af.setContent(html_f1bd4164911d52e44c4cfc6a9e3c9829);
+            
+        
+
+        marker_7397ce9937e918117e3c46daf87a3929.bindPopup(popup_5d952fe9461797781f23e6fb730084af)
+        ;
+
+        
+    
+    
+            var marker_8926764d086529e6212da393edb7b293 = L.marker(
+                [37.6511988, 127.0161604],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_701b142e781f549177737a5b2c8f5bc3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_58fe4eb2429e0f47e420be3e270d84dc = $(`<div id="html_58fe4eb2429e0f47e420be3e270d84dc" style="width: 100.0%; height: 100.0%;">덕성여자대학교</div>`)[0];
+                popup_701b142e781f549177737a5b2c8f5bc3.setContent(html_58fe4eb2429e0f47e420be3e270d84dc);
+            
+        
+
+        marker_8926764d086529e6212da393edb7b293.bindPopup(popup_701b142e781f549177737a5b2c8f5bc3)
+        ;
+
+        
+    
+    
+            var marker_18ffeff5e0f9adcacaeca8389212533f = L.marker(
+                [37.5574771, 127.0020518],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_843b7c927340d009379e80b4f8404e4b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9056677be1614d96c36779a28e2f5e4e = $(`<div id="html_9056677be1614d96c36779a28e2f5e4e" style="width: 100.0%; height: 100.0%;">동국대학교</div>`)[0];
+                popup_843b7c927340d009379e80b4f8404e4b.setContent(html_9056677be1614d96c36779a28e2f5e4e);
+            
+        
+
+        marker_18ffeff5e0f9adcacaeca8389212533f.bindPopup(popup_843b7c927340d009379e80b4f8404e4b)
+        ;
+
+        
+    
+    
+            var marker_5126b7e45d710ce66e16faa829a800fa = L.marker(
+                [37.6063202, 127.041808],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_784a8f97e02332e8b9b43650fbcdb895 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8ce879dccc36f76de782154e3938baaf = $(`<div id="html_8ce879dccc36f76de782154e3938baaf" style="width: 100.0%; height: 100.0%;">동덕여자대학교</div>`)[0];
+                popup_784a8f97e02332e8b9b43650fbcdb895.setContent(html_8ce879dccc36f76de782154e3938baaf);
+            
+        
+
+        marker_5126b7e45d710ce66e16faa829a800fa.bindPopup(popup_784a8f97e02332e8b9b43650fbcdb895)
+        ;
+
+        
+    
+    
+            var marker_f6c189b0eb09d1a5bbad865f419c048f = L.marker(
+                [37.5802046, 126.9234451],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_c970cf27cf9c7e4adfa6fff2730cdb15 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_24621e895eff867b654f2e38d77ffe6c = $(`<div id="html_24621e895eff867b654f2e38d77ffe6c" style="width: 100.0%; height: 100.0%;">명지대학교 서울캠퍼스 </div>`)[0];
+                popup_c970cf27cf9c7e4adfa6fff2730cdb15.setContent(html_24621e895eff867b654f2e38d77ffe6c);
+            
+        
+
+        marker_f6c189b0eb09d1a5bbad865f419c048f.bindPopup(popup_c970cf27cf9c7e4adfa6fff2730cdb15)
+        ;
+
+        
+    
+    
+            var marker_1228f55955f90f006bf81a279303f2eb = L.marker(
+                [37.6429515, 127.1054757],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_8067ff125267af73e20ccb0d7da4425d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a9d1ec8b10b1c4f4450fa290da42d984 = $(`<div id="html_a9d1ec8b10b1c4f4450fa290da42d984" style="width: 100.0%; height: 100.0%;">삼육대학교</div>`)[0];
+                popup_8067ff125267af73e20ccb0d7da4425d.setContent(html_a9d1ec8b10b1c4f4450fa290da42d984);
+            
+        
+
+        marker_1228f55955f90f006bf81a279303f2eb.bindPopup(popup_8067ff125267af73e20ccb0d7da4425d)
+        ;
+
+        
+    
+    
+            var marker_17d2d854a53ca2dd4a9ded3190384c90 = L.marker(
+                [37.602638, 126.955252],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_619845464264f2d8c30c89b8b127fec5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4a9816f40dd02019dff5cf5a12b0499a = $(`<div id="html_4a9816f40dd02019dff5cf5a12b0499a" style="width: 100.0%; height: 100.0%;">상명대학교 서울캠퍼스 </div>`)[0];
+                popup_619845464264f2d8c30c89b8b127fec5.setContent(html_4a9816f40dd02019dff5cf5a12b0499a);
+            
+        
+
+        marker_17d2d854a53ca2dd4a9ded3190384c90.bindPopup(popup_619845464264f2d8c30c89b8b127fec5)
+        ;
+
+        
+    
+    
+            var marker_8e94ab23e2877b1bd69cd1b3bab96a54 = L.marker(
+                [37.5509442, 126.9410023],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_1384123caaf52ab18783ac2980e14663 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7254c3bf79646b858548bcdf6674c463 = $(`<div id="html_7254c3bf79646b858548bcdf6674c463" style="width: 100.0%; height: 100.0%;">서강대학교</div>`)[0];
+                popup_1384123caaf52ab18783ac2980e14663.setContent(html_7254c3bf79646b858548bcdf6674c463);
+            
+        
+
+        marker_8e94ab23e2877b1bd69cd1b3bab96a54.bindPopup(popup_1384123caaf52ab18783ac2980e14663)
+        ;
+
+        
+    
+    
+            var marker_b8fc30e90b7f8528e4b2f974a941172a = L.marker(
+                [37.615095, 127.0131113],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_c0827d56cbfa3b32e480c7ffd3e9502a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f33e923bc26e7c7728039a14aefe931f = $(`<div id="html_f33e923bc26e7c7728039a14aefe931f" style="width: 100.0%; height: 100.0%;">서경대학교</div>`)[0];
+                popup_c0827d56cbfa3b32e480c7ffd3e9502a.setContent(html_f33e923bc26e7c7728039a14aefe931f);
+            
+        
+
+        marker_b8fc30e90b7f8528e4b2f974a941172a.bindPopup(popup_c0827d56cbfa3b32e480c7ffd3e9502a)
+        ;
+
+        
+    
+    
+            var marker_b741fb3c45a9b44d5b0558df1303d2a8 = L.marker(
+                [37.6316684, 127.0774813],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_a0005394498c4a9dc223e55975665b22 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4e7c106dc67697251de807455931f779 = $(`<div id="html_4e7c106dc67697251de807455931f779" style="width: 100.0%; height: 100.0%;">서울과학기술대학교</div>`)[0];
+                popup_a0005394498c4a9dc223e55975665b22.setContent(html_4e7c106dc67697251de807455931f779);
+            
+        
+
+        marker_b741fb3c45a9b44d5b0558df1303d2a8.bindPopup(popup_a0005394498c4a9dc223e55975665b22)
+        ;
+
+        
+    
+    
+            var marker_97080b94589d4f42062f0f9943ed757e = L.marker(
+                [37.4899615, 127.0164124],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_15bfb3979b92f1d4bc9941bb7e091382 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_72e9c5cb5c13f37e7da42d5225d120fe = $(`<div id="html_72e9c5cb5c13f37e7da42d5225d120fe" style="width: 100.0%; height: 100.0%;">서울교육대학교</div>`)[0];
+                popup_15bfb3979b92f1d4bc9941bb7e091382.setContent(html_72e9c5cb5c13f37e7da42d5225d120fe);
+            
+        
+
+        marker_97080b94589d4f42062f0f9943ed757e.bindPopup(popup_15bfb3979b92f1d4bc9941bb7e091382)
+        ;
+
+        
+    
+    
+            var marker_d74d0bab313d3fcf4e29370f0542d391 = L.marker(
+                [37.6009228, 126.9123818],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_245681a506126b042f18a99b49074ea6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dc83c0817be4a7245dd4842307258d55 = $(`<div id="html_dc83c0817be4a7245dd4842307258d55" style="width: 100.0%; height: 100.0%;">서울기독대학교</div>`)[0];
+                popup_245681a506126b042f18a99b49074ea6.setContent(html_dc83c0817be4a7245dd4842307258d55);
+            
+        
+
+        marker_d74d0bab313d3fcf4e29370f0542d391.bindPopup(popup_245681a506126b042f18a99b49074ea6)
+        ;
+
+        
+    
+    
+            var marker_3929af4138ed2708be0186727cc62334 = L.marker(
+                [37.459882, 126.9519053],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_13cd102043a39077c873e0c6417f65c8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_143da6f468a9dddd54b0cb7caa668220 = $(`<div id="html_143da6f468a9dddd54b0cb7caa668220" style="width: 100.0%; height: 100.0%;">서울대학교</div>`)[0];
+                popup_13cd102043a39077c873e0c6417f65c8.setContent(html_143da6f468a9dddd54b0cb7caa668220);
+            
+        
+
+        marker_3929af4138ed2708be0186727cc62334.bindPopup(popup_13cd102043a39077c873e0c6417f65c8)
+        ;
+
+        
+    
+    
+            var marker_ddc10f658f30a4686a4a5e9e4c50612a = L.marker(
+                [37.5838657, 127.0587771],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_db23b90a7823782f8ba0e133a3880dc5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_13a5c623813a32deae0ffed289fc392b = $(`<div id="html_13a5c623813a32deae0ffed289fc392b" style="width: 100.0%; height: 100.0%;">서울시립대학교</div>`)[0];
+                popup_db23b90a7823782f8ba0e133a3880dc5.setContent(html_13a5c623813a32deae0ffed289fc392b);
+            
+        
+
+        marker_ddc10f658f30a4686a4a5e9e4c50612a.bindPopup(popup_db23b90a7823782f8ba0e133a3880dc5)
+        ;
+
+        
+    
+    
+            var marker_27c79644fcad5202a50793f27ca999ab = L.marker(
+                [37.6281126, 127.0904568],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_ddf29e84813eade51edd1edf9dab678a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3b4f083af960919ecc134de154b917a8 = $(`<div id="html_3b4f083af960919ecc134de154b917a8" style="width: 100.0%; height: 100.0%;">서울여자대학교</div>`)[0];
+                popup_ddf29e84813eade51edd1edf9dab678a.setContent(html_3b4f083af960919ecc134de154b917a8);
+            
+        
+
+        marker_27c79644fcad5202a50793f27ca999ab.bindPopup(popup_ddf29e84813eade51edd1edf9dab678a)
+        ;
+
+        
+    
+    
+            var marker_0d2dcf1dfb4c382799eb21e2a758593a = L.marker(
+                [37.4965411, 126.8512616],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_d32d16becbadaae3b3a5bbd33a2cf08c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c78cdfc41d507403d0f7d3cb7dd96520 = $(`<div id="html_c78cdfc41d507403d0f7d3cb7dd96520" style="width: 100.0%; height: 100.0%;">서울한영대학교</div>`)[0];
+                popup_d32d16becbadaae3b3a5bbd33a2cf08c.setContent(html_c78cdfc41d507403d0f7d3cb7dd96520);
+            
+        
+
+        marker_0d2dcf1dfb4c382799eb21e2a758593a.bindPopup(popup_d32d16becbadaae3b3a5bbd33a2cf08c)
+        ;
+
+        
+    
+    
+            var marker_bb57e65cba40961a5a3a92c12ca9d62f = L.marker(
+                [37.4872325, 126.8253202],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_689a4f91d5eed22534d8d69056599748 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_86ca8b288f7fb6f42a4ed3a0389f8542 = $(`<div id="html_86ca8b288f7fb6f42a4ed3a0389f8542" style="width: 100.0%; height: 100.0%;">성공회대학교</div>`)[0];
+                popup_689a4f91d5eed22534d8d69056599748.setContent(html_86ca8b288f7fb6f42a4ed3a0389f8542);
+            
+        
+
+        marker_bb57e65cba40961a5a3a92c12ca9d62f.bindPopup(popup_689a4f91d5eed22534d8d69056599748)
+        ;
+
+        
+    
+    
+            var marker_8b3ed765ef944a7677ffd0ee27dfe0d4 = L.marker(
+                [37.588227, 126.993606],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_548d721770a142720efc6771887efc0f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4e1f8e1e52429dd3c41327f68053f4bc = $(`<div id="html_4e1f8e1e52429dd3c41327f68053f4bc" style="width: 100.0%; height: 100.0%;">성균관대학교 서울캠퍼스  </div>`)[0];
+                popup_548d721770a142720efc6771887efc0f.setContent(html_4e1f8e1e52429dd3c41327f68053f4bc);
+            
+        
+
+        marker_8b3ed765ef944a7677ffd0ee27dfe0d4.bindPopup(popup_548d721770a142720efc6771887efc0f)
+        ;
+
+        
+    
+    
+            var marker_c0262278b7116dbffed2e2057279f70b = L.marker(
+                [37.5913103, 127.0221312],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_2501704a8790ef52f86018b4534b1bbf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fc498db5858b3d2280eccb4c73759e60 = $(`<div id="html_fc498db5858b3d2280eccb4c73759e60" style="width: 100.0%; height: 100.0%;">성신여자대학교</div>`)[0];
+                popup_2501704a8790ef52f86018b4534b1bbf.setContent(html_fc498db5858b3d2280eccb4c73759e60);
+            
+        
+
+        marker_c0262278b7116dbffed2e2057279f70b.bindPopup(popup_2501704a8790ef52f86018b4534b1bbf)
+        ;
+
+        
+    
+    
+            var marker_a8fa5bb5649f3b3eb241f70fd2d24275 = L.marker(
+                [37.5502596, 127.073139],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_1031c2d74cc27ffba12abe3c6a5e0111 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_151a128a859b3c1c5fa8df80d0334bd1 = $(`<div id="html_151a128a859b3c1c5fa8df80d0334bd1" style="width: 100.0%; height: 100.0%;">세종대학교</div>`)[0];
+                popup_1031c2d74cc27ffba12abe3c6a5e0111.setContent(html_151a128a859b3c1c5fa8df80d0334bd1);
+            
+        
+
+        marker_a8fa5bb5649f3b3eb241f70fd2d24275.bindPopup(popup_1031c2d74cc27ffba12abe3c6a5e0111)
+        ;
+
+        
+    
+    
+            var marker_3d96758e98562b160206710ec9ba24ab = L.marker(
+                [37.5463644, 126.9648311],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_2d02e722ff4272eefdda493d50a767a9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5a00958ee93bb07173fd36839442040c = $(`<div id="html_5a00958ee93bb07173fd36839442040c" style="width: 100.0%; height: 100.0%;">숙명여자대학교</div>`)[0];
+                popup_2d02e722ff4272eefdda493d50a767a9.setContent(html_5a00958ee93bb07173fd36839442040c);
+            
+        
+
+        marker_3d96758e98562b160206710ec9ba24ab.bindPopup(popup_2d02e722ff4272eefdda493d50a767a9)
+        ;
+
+        
+    
+    
+            var marker_bbcd4816758b7ccf9f000e5008649ca6 = L.marker(
+                [37.4963111, 126.9574596],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_0e3e6418a5dc2199bc0247b1f91a4938 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1447fd89f2f91ffa2b6c25804644d0ba = $(`<div id="html_1447fd89f2f91ffa2b6c25804644d0ba" style="width: 100.0%; height: 100.0%;">숭실대학교</div>`)[0];
+                popup_0e3e6418a5dc2199bc0247b1f91a4938.setContent(html_1447fd89f2f91ffa2b6c25804644d0ba);
+            
+        
+
+        marker_bbcd4816758b7ccf9f000e5008649ca6.bindPopup(popup_0e3e6418a5dc2199bc0247b1f91a4938)
+        ;
+
+        
+    
+    
+            var marker_a7bd8eb7268884bc0761aea93e4b1409 = L.marker(
+                [37.565784, 126.938572],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_52d7829e7e5ce6e5d3e335b75b5cc85d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_82f671e74a925577828d285c9dcd5d14 = $(`<div id="html_82f671e74a925577828d285c9dcd5d14" style="width: 100.0%; height: 100.0%;">연세대학교</div>`)[0];
+                popup_52d7829e7e5ce6e5d3e335b75b5cc85d.setContent(html_82f671e74a925577828d285c9dcd5d14);
+            
+        
+
+        marker_a7bd8eb7268884bc0761aea93e4b1409.bindPopup(popup_52d7829e7e5ce6e5d3e335b75b5cc85d)
+        ;
+
+        
+    
+    
+            var marker_5ec0145d183a24c316d3f64de25ed06d = L.marker(
+                [37.6238188, 127.0988783],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_0d47024176a9456538ab31031ebb3e84 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4e8dccf82b81ee9072be9e028e2d4085 = $(`<div id="html_4e8dccf82b81ee9072be9e028e2d4085" style="width: 100.0%; height: 100.0%;">육군사관학교</div>`)[0];
+                popup_0d47024176a9456538ab31031ebb3e84.setContent(html_4e8dccf82b81ee9072be9e028e2d4085);
+            
+        
+
+        marker_5ec0145d183a24c316d3f64de25ed06d.bindPopup(popup_0d47024176a9456538ab31031ebb3e84)
+        ;
+
+        
+    
+    
+            var marker_f660b65169aab4c1ece42b22a349b21d = L.marker(
+                [37.5643079, 126.9501786],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_7b6d9dbf51867804e0ed724fb223333e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cb125e4c62c2cc45d2ae9e9de272fad4 = $(`<div id="html_cb125e4c62c2cc45d2ae9e9de272fad4" style="width: 100.0%; height: 100.0%;">이화여자대학교</div>`)[0];
+                popup_7b6d9dbf51867804e0ed724fb223333e.setContent(html_cb125e4c62c2cc45d2ae9e9de272fad4);
+            
+        
+
+        marker_f660b65169aab4c1ece42b22a349b21d.bindPopup(popup_7b6d9dbf51867804e0ed724fb223333e)
+        ;
+
+        
+    
+    
+            var marker_c5d6050c6d8a786d65ea9efb2fdd28f9 = L.marker(
+                [37.5505112, 127.1034577],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_652bea2ccee0996a86b76c8f694a2a38 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e1da261c61994e550fe70c68b6d66a95 = $(`<div id="html_e1da261c61994e550fe70c68b6d66a95" style="width: 100.0%; height: 100.0%;">장로회신학대학교</div>`)[0];
+                popup_652bea2ccee0996a86b76c8f694a2a38.setContent(html_e1da261c61994e550fe70c68b6d66a95);
+            
+        
+
+        marker_c5d6050c6d8a786d65ea9efb2fdd28f9.bindPopup(popup_652bea2ccee0996a86b76c8f694a2a38)
+        ;
+
+        
+    
+    
+            var marker_2e5ce7c12b6fdd6bf8b6377d6bccd503 = L.marker(
+                [37.5050881, 126.9571012],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_19023e88c89d493cd15955ead6db349b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e9292738c66c53bc11470fab7f8eebea = $(`<div id="html_e9292738c66c53bc11470fab7f8eebea" style="width: 100.0%; height: 100.0%;">중앙대학교 서울캠퍼스 </div>`)[0];
+                popup_19023e88c89d493cd15955ead6db349b.setContent(html_e9292738c66c53bc11470fab7f8eebea);
+            
+        
+
+        marker_2e5ce7c12b6fdd6bf8b6377d6bccd503.bindPopup(popup_19023e88c89d493cd15955ead6db349b)
+        ;
+
+        
+    
+    
+            var marker_14fd1d37b39b283f1ffd07fa4768b091 = L.marker(
+                [37.4886232, 126.9668169],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_2f4d8504c788a050eddc9e7535fcdaf4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5aeadf9c54d1cc61bade4f9643c92aaf = $(`<div id="html_5aeadf9c54d1cc61bade4f9643c92aaf" style="width: 100.0%; height: 100.0%;">총신대학교</div>`)[0];
+                popup_2f4d8504c788a050eddc9e7535fcdaf4.setContent(html_5aeadf9c54d1cc61bade4f9643c92aaf);
+            
+        
+
+        marker_14fd1d37b39b283f1ffd07fa4768b091.bindPopup(popup_2f4d8504c788a050eddc9e7535fcdaf4)
+        ;
+
+        
+    
+    
+            var marker_39d271c259b7d1a110b4e8cc315b112d = L.marker(
+                [37.5624515, 126.9534165],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_5298e21bb57ba7198539e92de3d8219f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b19c044d33c657c434950f600c251257 = $(`<div id="html_b19c044d33c657c434950f600c251257" style="width: 100.0%; height: 100.0%;">추계예술대학교</div>`)[0];
+                popup_5298e21bb57ba7198539e92de3d8219f.setContent(html_b19c044d33c657c434950f600c251257);
+            
+        
+
+        marker_39d271c259b7d1a110b4e8cc315b112d.bindPopup(popup_5298e21bb57ba7198539e92de3d8219f)
+        ;
+
+        
+    
+    
+            var marker_2e261dc8e73ac200f2c44704aff05207 = L.marker(
+                [37.5786127, 127.0032905],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_38a69bcd68f844a2e44ca6698f8cf877 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_89161bfecda3a482102191139468f7bd = $(`<div id="html_89161bfecda3a482102191139468f7bd" style="width: 100.0%; height: 100.0%;">한국방송통신대학교</div>`)[0];
+                popup_38a69bcd68f844a2e44ca6698f8cf877.setContent(html_89161bfecda3a482102191139468f7bd);
+            
+        
+
+        marker_2e261dc8e73ac200f2c44704aff05207.bindPopup(popup_38a69bcd68f844a2e44ca6698f8cf877)
+        ;
+
+        
+    
+    
+            var marker_87dcf03f835e250acc8d5160d2f20a3c = L.marker(
+                [37.6487485, 127.0643199],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_d55cd6f9ce5e53bdc16ff8f1cb4f5d60 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1d9996c6e62cf328904b59a159a5219f = $(`<div id="html_1d9996c6e62cf328904b59a159a5219f" style="width: 100.0%; height: 100.0%;">한국성서대학교</div>`)[0];
+                popup_d55cd6f9ce5e53bdc16ff8f1cb4f5d60.setContent(html_1d9996c6e62cf328904b59a159a5219f);
+            
+        
+
+        marker_87dcf03f835e250acc8d5160d2f20a3c.bindPopup(popup_d55cd6f9ce5e53bdc16ff8f1cb4f5d60)
+        ;
+
+        
+    
+    
+            var marker_329c573a1049e40a8b5a10a72eeab2d3 = L.marker(
+                [37.6049973, 127.0567397],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_52a1ca045cd7e28b6f61de2ec374496c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c2587b9eba44eea8c7c5eb38d09b9e8c = $(`<div id="html_c2587b9eba44eea8c7c5eb38d09b9e8c" style="width: 100.0%; height: 100.0%;">한국예술종합학교</div>`)[0];
+                popup_52a1ca045cd7e28b6f61de2ec374496c.setContent(html_c2587b9eba44eea8c7c5eb38d09b9e8c);
+            
+        
+
+        marker_329c573a1049e40a8b5a10a72eeab2d3.bindPopup(popup_52a1ca045cd7e28b6f61de2ec374496c)
+        ;
+
+        
+    
+    
+            var marker_c5f2f32b612336bc7742d616b1176126 = L.marker(
+                [37.597319, 127.057843],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_adcb29e046b0fbce720134144698ec91 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0b17a1a705ae92022c41b8595eff0817 = $(`<div id="html_0b17a1a705ae92022c41b8595eff0817" style="width: 100.0%; height: 100.0%;">한국외국어대학교</div>`)[0];
+                popup_adcb29e046b0fbce720134144698ec91.setContent(html_0b17a1a705ae92022c41b8595eff0817);
+            
+        
+
+        marker_c5f2f32b612336bc7742d616b1176126.bindPopup(popup_adcb29e046b0fbce720134144698ec91)
+        ;
+
+        
+    
+    
+            var marker_4e94c581a907493f12f6404b69ebe4b1 = L.marker(
+                [37.5196266, 127.1309837],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_285e98f0abff76ff5603b20fe2aaf188 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f4913bede9adbb05aa387d34715b95d1 = $(`<div id="html_f4913bede9adbb05aa387d34715b95d1" style="width: 100.0%; height: 100.0%;">한국체육대학교</div>`)[0];
+                popup_285e98f0abff76ff5603b20fe2aaf188.setContent(html_f4913bede9adbb05aa387d34715b95d1);
+            
+        
+
+        marker_4e94c581a907493f12f6404b69ebe4b1.bindPopup(popup_285e98f0abff76ff5603b20fe2aaf188)
+        ;
+
+        
+    
+    
+            var marker_32e97e5dce3f5f2f6c101f98f8a9c290 = L.marker(
+                [37.5817849, 127.010369],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_e4c0fe6d477d7dffc702eb1b0165a07e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e430489722c128cc26f14192ed3d4477 = $(`<div id="html_e430489722c128cc26f14192ed3d4477" style="width: 100.0%; height: 100.0%;">한성대학교</div>`)[0];
+                popup_e4c0fe6d477d7dffc702eb1b0165a07e.setContent(html_e430489722c128cc26f14192ed3d4477);
+            
+        
+
+        marker_32e97e5dce3f5f2f6c101f98f8a9c290.bindPopup(popup_e4c0fe6d477d7dffc702eb1b0165a07e)
+        ;
+
+        
+    
+    
+            var marker_7ce5b2ba156f0838f075e0a813784e92 = L.marker(
+                [37.5572321, 127.0453219],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_3c993d54978aa64ad0f68286b35c30d2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5efc259a95ee24e732ef27e46bcc38ec = $(`<div id="html_5efc259a95ee24e732ef27e46bcc38ec" style="width: 100.0%; height: 100.0%;">한양대학교</div>`)[0];
+                popup_3c993d54978aa64ad0f68286b35c30d2.setContent(html_5efc259a95ee24e732ef27e46bcc38ec);
+            
+        
+
+        marker_7ce5b2ba156f0838f075e0a813784e92.bindPopup(popup_3c993d54978aa64ad0f68286b35c30d2)
+        ;
+
+        
+    
+    
+            var marker_76f0eab51417c34a5722b716440d6c87 = L.marker(
+                [37.5514642, 126.9250106],
+                {
+}
+            ).addTo(map_c990697310ced697b552d4963da10ffe);
+        
+    
+        var popup_17938ce127d06d8475a5ccccb2cd5647 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8d3b5599f0f18e25a09a0dd94adb3c64 = $(`<div id="html_8d3b5599f0f18e25a09a0dd94adb3c64" style="width: 100.0%; height: 100.0%;">홍익대학교</div>`)[0];
+                popup_17938ce127d06d8475a5ccccb2cd5647.setContent(html_8d3b5599f0f18e25a09a0dd94adb3c64);
+            
+        
+
+        marker_76f0eab51417c34a5722b716440d6c87.bindPopup(popup_17938ce127d06d8475a5ccccb2cd5647)
+        ;
+
+        
+    
+</script>
+</html>
